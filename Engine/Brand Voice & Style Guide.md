@@ -1,8 +1,9 @@
-# Brand Voice & Style Guide
-
+---
+engine_id: 406826bb-cef5-8147-a05b-ff75d18ea983
+---
 Version: 1.0 · Last updated: 2026-10-24
 
-> Every script is written from this page. It takes over the "Language and script style" section of Content DNA. **First-time setup:** compare it with section 8 of your Aliyan_AI_Content_DNA.md, keep whichever wording is newer, and then delete section 8 from the DNA, so the rules live in one place.
+> [!note]- Every script is written from this page. It takes over the "Language and script style" section of Content DNA. Setup done (2026-10-27): DNA section 8 was merged here and removed from the DNA (DNA v1.2).
 
 ## 1. Voice in one line
 
@@ -10,10 +11,10 @@ Direct, confident, a bit contrarian. Big-brother energy: I've done this, here's 
 
 ## 2. Language
 
-- **Mix:** 70% English / 30% Roman Urdu. Urdu carries emotion, punch and relatability ("yaar", "seedhi baat", "bas itna samjho"). English carries the concepts.
-- **Always English:** AI, tool names, business and money terms (client, offer, workflow, freelancing, income, system).
-- **Code-switch naturally,** mid-sentence where a person would. Never translate the same line twice.
-- **Reading level:** a smart 20-year-old who knows ChatGPT but not workflows.
+- Mix: 70% English / 30% Roman Urdu. Urdu carries emotion, punch and relatability ("yaar", "seedhi baat", "bas itna samjho"). English carries the concepts.
+- Always English: AI, tool names, business and money terms (client, offer, workflow, freelancing, income, system).
+- Code-switch naturally, mid-sentence where a person would. Never translate the same line twice.
+- Reading level: a smart 20-year-old who knows ChatGPT but not workflows.
 
 ## 3. Rhythm and structure
 
@@ -34,13 +35,15 @@ Direct, confident, a bit contrarian. Big-brother energy: I've done this, here's 
 
 ## 5. Dos and don'ts
 
-**Do**
+Do
+
 - Take a clear side.
 - Give one usable takeaway per video.
 - Show the "how" in at least one beat.
 - Say "CREATOR INPUT REQUIRED" when a line needs your real proof.
 
-**Don't**
+Don't
+
 - Become an AI tool directory, generic motivation, get-rich-quick, freelancing-only or a random opinion page.
 - Copy another creator's wording, examples or stories.
 - Stack 3 CTAs. One action only.
@@ -48,13 +51,13 @@ Direct, confident, a bit contrarian. Big-brother energy: I've done this, here's 
 
 ## 6. CTA conventions
 
-- Pull the wording from the **CTA Bank**, matched to the content job: Reach → Follow or Share, Trust → Save or Comment, Conversion → DM START or DM AUTOMATE.
+- Pull the wording from the CTA Bank, matched to the content job: Reach → Follow or Share, Trust → Save or Comment, Conversion → DM START or DM AUTOMATE.
 - Maximum 1 Conversion CTA a week (current growth phase).
 - The CTA is the second-to-last line, or the last line if there's no loop ending.
 
 ## 7. Hooks
 
-Use the **Hook Library** families (Contrarian, Pain, Curiosity, Challenge, Rhythmic). The 3 hook alternates in each script must come from 3 different families.
+Use the Hook Library families (Contrarian, Pain, Curiosity, Challenge, Rhythmic). The 3 hook alternates in each script must come from 3 different families.
 
 ## 8. Example scripts (add your best 3–5 here; Claude imitates these most)
 

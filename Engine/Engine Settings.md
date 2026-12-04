@@ -1,8 +1,9 @@
-# Engine Settings
-
+---
+engine_id: 406826bb-cef5-811a-a1dd-e32bca0f7372
+---
 Version: 1.0 · Last updated: 2026-10-24
 
-> Every Claude run reads this page first. Change a value here and the next run uses it, with no code changes. The trend weights are also written into the Raw Content `Trend score` formula, so if you change them, update that formula too.
+> [!note]- Every Claude run reads this page first. Change a value here and the next run uses it, with no code changes. The trend weights are also written into the Raw Content Trend score formula, so if you change them, update that formula too.
 
 ## Discovery
 
@@ -80,4 +81,9 @@ Version: 1.0 · Last updated: 2026-10-24
 | Post-date offset (days) | 3 |
 | Post-date base | slot_date (slot_date or added_date) |
 | News candidates per day | 5 |
+
+## Engine v3 settings
+
+| Setting | Value |
+| --- | --- |
 | Notifications | Off (On = Telegram/email after each scheduled run that changes something) |
