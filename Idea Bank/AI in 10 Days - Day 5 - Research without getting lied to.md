@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day5
-Suggested hook: AI tumse jhoot bolta hai. Aur bohot confidence se bolta hai.
+Suggested hook: 'AI lies to you. Aur bohot confidence se bolta hai.'
 Topic tags:
 - AI in 10 Days
 - Intermediate
@@ -26,13 +26,13 @@ AI in 10 Days · Day 5 of 10 · Intermediate. Next series after Day 10: How to M
 
 ## Approved script (use word for word as variation A)
 
-AI tumse jhoot bolta hai. Aur bohot confidence se bolta hai.
+AI lies to you. Aur bohot confidence se bolta hai.
 Welcome to AI in 10 Days. Day 5.
-AI ki memory purani hoti hai. Internet aaj ka hai.
-Samjho AI ek student hai jo jawab na aaye toh bhi kuch na kuch likh deta hai.
-"Latest prices batao" bolo, toh woh guess kar sakta hai.
+AI's memory is old. Internet aaj ka hai.
+Think of AI as a student jo jawab na aaye toh bhi kuch na kuch likh deta hai.
+Ask for "latest prices", toh woh guess kar sakta hai.
 Seedhi baat: 3 rules.
-Web search on karo. Bade sawal ke liye deep research use karo. Aur hamesha bolo: "give me your sources", phir link khud kholo.
+Turn on web search. Bade sawal ke liye deep research use karo. And always ask: "give me your sources", phir link khud kholo.
 Same AI. Ab jawab ke saath proof bhi.
-AI pe bharosa nahi karna. Check karna hai.
+Don't just trust AI. Check karna hai.
 Week 1 done. Follow karo, kal Day 6 se AI dekhega, bolega aur banayega.

@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day7
-Suggested hook: Excel dekh ke dimaag band ho jata hai? Ab zaroorat nahi.
+Suggested hook: 'Excel dekh ke dimaag band ho jata hai? Not anymore.'
 Topic tags:
 - AI in 10 Days
 - Intermediate
@@ -27,13 +27,13 @@ AI in 10 Days · Day 7 of 10 · Intermediate. Next series after Day 10: How to M
 
 ## Approved script (use word for word as variation A)
 
-Excel dekh ke dimaag band ho jata hai? Ab zaroorat nahi.
+Excel dekh ke dimaag band ho jata hai? Not anymore.
 Welcome to AI in 10 Days. Day 7.
-Data sab ke paas hota hai. Jawab nikalna mushkil hota hai.
-Samjho AI ek analyst hai jo tumhari file 10 second mein padh leta hai.
-File upload karo, aur seedha sawal poocho.
-Seedhi baat: 3 sawal.
-"Which month did best?" "Make a chart." "What's unusual in this data?" PDF ho toh: "5 points mein summary, aur saari deadlines."
+Everyone has data. Jawab nikalna mushkil hota hai.
+Think of AI as an analyst jo tumhari file 10 second mein padh leta hai.
+Upload the file, aur seedha sawal poocho.
+Seedhi baat: 3 questions.
+"Which month did best?" "Make a chart." "What's unusual in this data?" PDF ho toh: "summary in 5 points, aur saari deadlines."
 Same file. Ab report ready hai.
-Formula yaad nahi karna. Sawal poochna hai.
-Yeh wohi kaam hai jo har business ko roz chahiye. Save this, kal Day 8 se Pro level.
+Formula yaad nahi karna. Just ask the question.
+Every business needs this kaam, roz. Save this, kal Day 8 se Pro level.

@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day9
-Suggested hook: Chatbot jawab deta hai. Agent kaam karta hai.
+Suggested hook: 'A chatbot answers. Agent kaam karta hai.'
 Topic tags:
 - AI in 10 Days
 - Pro
@@ -27,13 +27,13 @@ AI in 10 Days · Day 9 of 10 · Pro. Next series after Day 10: How to Make Money
 
 ## Approved script (use word for word as variation A)
 
-Chatbot jawab deta hai. Agent kaam karta hai.
+A chatbot answers. Agent kaam karta hai.
 Welcome to AI in 10 Days. Day 9.
-Automation fixed raasta chalti hai. Agent raasta khud dhoondta hai.
-Samjho agent ek assistant hai jisko tumne apne apps ki chaabi de di.
-Email, calendar, docs, sheets connect karo, aur sirf goal batao.
+Automation follows a fixed path. Agent raasta khud dhoondta hai.
+Think of an agent as an assistant jisko tumne apne apps ki chaabi de di.
+Connect email, calendar, docs, sheets, aur sirf goal batao.
 Seedhi baat: 3 rules.
-Connect: sirf woh apps jo kaam ke liye zaroori hain. Goal: clear aur ek kaam. Access: pehle sirf read, bharosa bane toh zyada.
+Connect: only the apps you need. Goal: clear aur ek kaam. Access: read-only first, bharosa bane toh zyada.
 Same AI. Ab jawab nahi, action.
-Har kaam khud nahi karna. Delegate karna hai.
-Kal last day. Sab jodenge, aur phir paise ki baat. Share karo.
+Har kaam khud nahi karna. Delegate it.
+Tomorrow is the last day. Sab jodenge, aur phir paise ki baat. Share karo.

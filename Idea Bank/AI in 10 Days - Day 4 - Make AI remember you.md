@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day4
-Suggested hook: Har nayi chat mein AI ko dobara apne baare mein samjhate ho? Yeh time waste hai.
+Suggested hook: 'Every new chat, you explain yourself again? Yeh time waste hai.'
 Topic tags:
 - AI in 10 Days
 - Intermediate
@@ -26,13 +26,13 @@ AI in 10 Days · Day 4 of 10 · Intermediate. Next series after Day 10: How to M
 
 ## Approved script (use word for word as variation A)
 
-Har nayi chat mein AI ko dobara apne baare mein samjhate ho? Yeh time waste hai.
+Every new chat, you explain yourself again? Yeh time waste hai.
 Welcome to AI in 10 Days. Day 4.
-Normal chat sab bhool jaati hai. Setup wali chat yaad rakhti hai.
-Samjho har nayi chat ek naya intern hai. Har baar pehla din.
-Isko permanent employee banao.
+A normal chat forgets everything. Setup wali chat yaad rakhti hai.
+Think of every new chat as a new intern. Har baar pehla din.
+Make it a permanent employee.
 Seedhi baat: 2 settings.
-Custom instructions: ek baar likho tum kaun ho, kya karte ho, kaisa tone chahiye. Projects ya custom GPTs: har kaam ka alag assistant, apni files ke saath.
+Custom instructions: write once who you are, kya karte ho, kaisa tone chahiye. Projects or custom GPTs: one assistant per job, apni files ke saath.
 Same AI. Ab har chat tumhe already jaanti hai.
 Baar baar samjhana nahi. Ek baar set karna hai.
-Comment karo tumhara pehla assistant kis kaam ke liye hoga. Kal Day 5: research.
+Comment karo your first assistant kis kaam ke liye hoga. Kal Day 5: research.

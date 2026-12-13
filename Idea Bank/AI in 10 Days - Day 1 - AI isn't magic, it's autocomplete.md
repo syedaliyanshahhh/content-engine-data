@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day1
-Suggested hook: Tum AI ko Google ki tarah use kar rahe ho. Isi liye results bekaar hain.
+Suggested hook: 'You''re using AI like Google. Isi liye results bekaar hain.'
 Topic tags:
 - AI in 10 Days
 - Beginner
@@ -26,13 +26,13 @@ AI in 10 Days · Day 1 of 10 · Beginner. Next series after Day 10: How to Make 
 
 ## Approved script (use word for word as variation A)
 
-Tum AI ko Google ki tarah use kar rahe ho. Isi liye results bekaar hain.
+You're using AI like Google. Isi liye results bekaar hain.
 Welcome to AI in 10 Days. Day 1.
-Google cheezein dhoondta hai. AI cheezein banata hai.
-Samjho AI ek bohot smart intern hai, jisko tumhare baare mein kuch nahi pata.
+Google finds things. AI cheezein banata hai.
+Think of AI as a very smart intern, jisko tumhare baare mein kuch nahi pata.
 "Write a post" bolo, toh generic post milegi.
 Seedhi baat: give it 4 things.
-Role: who it should act like. Context: who you are, who it's for. Task: exactly what you want. Format: length, tone, style.
+Role: who it should act like. Context: who you are, kis ke liye hai. Task: exactly what you want. Format: length, tone, style.
 Same AI. Better instructions. Completely different output.
 Tool nahi badalna. Instructions badalni hain.
 Save this, kal Day 2 mein isko use karenge.

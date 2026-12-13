@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day8
-Suggested hook: AI se chat karna skill nahi. AI ko kaam pe lagana skill hai.
+Suggested hook: 'Chatting with AI is not a skill. AI ko kaam pe lagana skill hai.'
 Topic tags:
 - AI in 10 Days
 - Pro
@@ -27,13 +27,13 @@ AI in 10 Days · Day 8 of 10 · Pro. Next series after Day 10: How to Make Money
 
 ## Approved script (use word for word as variation A)
 
-AI se chat karna skill nahi. AI ko kaam pe lagana skill hai.
+Chatting with AI is not a skill. AI ko kaam pe lagana skill hai.
 Welcome to AI in 10 Days. Day 8. Pro level shuru.
-Chat tum karte ho. Automation khud chalti hai.
-Samjho automation ek domino line hai. Pehla gira, baaki khud girte hain.
-Example: form fill hua, AI ne reply likha, email khud chala gaya.
+You do the chat. Automation khud chalti hai.
+Think of automation as a domino line. Pehla gira, baaki khud girte hain.
+Example: a form gets filled, AI ne reply likha, email khud chala gaya.
 Seedhi baat: 3 blocks.
-Trigger: kya hone pe shuru ho. AI step: kya likhe ya samjhe. Action: kahan bheje. Zapier, Make ya n8n mein drag, drop, connect.
-Same kaam. Ab tumhare bina hota hai.
-Kaam khud nahi karna. System se karwana hai.
-Aur yahi woh skill hai jiske liye businesses pay karte hain. Save this, kal Day 9 mein agents.
+Trigger: what starts it. AI step: kya likhe ya samjhe. Action: where it goes. Zapier, Make ya n8n mein drag, drop, connect.
+Same kaam. Now it runs without you.
+Kaam khud nahi karna. Let the system do it.
+And this is the skill businesses pay for. Save this, kal Day 9 mein agents.

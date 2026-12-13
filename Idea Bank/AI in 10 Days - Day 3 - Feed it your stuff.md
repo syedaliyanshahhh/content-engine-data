@@ -10,7 +10,7 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day3
-Suggested hook: AI ki writing sab pehchaan lete hain. Kyunke tumne usse apna kuch diya hi nahi.
+Suggested hook: 'Everyone can spot AI writing. Kyunke tumne usse apna kuch diya hi nahi.'
 Topic tags:
 - AI in 10 Days
 - Beginner
@@ -26,13 +26,13 @@ AI in 10 Days · Day 3 of 10 · Beginner. Next series after Day 10: How to Make 
 
 ## Approved script (use word for word as variation A)
 
-AI ki writing sab pehchaan lete hain. Kyunke tumne usse apna kuch diya hi nahi.
+Everyone can spot AI writing. Kyunke tumne usse apna kuch diya hi nahi.
 Welcome to AI in 10 Days. Day 3.
-Prompt batata hai kya karna hai. Material batata hai kaisa karna hai.
-Samjho AI ek naya employee hai. Usne tumhara kaam kabhi dekha hi nahi.
-Kuch nahi doge, toh woh guess karega.
+The prompt tells it what to do. Material batata hai kaise karna hai.
+Think of AI as a new employee. Usne tumhara kaam kabhi dekha hi nahi.
+Give it nothing, toh woh guess karega.
 Seedhi baat: give it 3 things.
-Files: notes, PDFs, purane proposals. Examples: "is tarah ka chahiye." Your voice: 2–3 purani posts, aur bolo "write in this style."
+Files: notes, PDFs, old proposals. Examples: "is tarah ka chahiye." Your voice: 2–3 old posts, aur bolo "write in this style."
 Same AI. Ab output tumhare jaisa hai.
 Prompt nahi badalna. Material dena hai.
 Save this, kal Day 4 mein AI ko yeh sab yaad karwayenge.
