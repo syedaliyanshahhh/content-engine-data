@@ -11,7 +11,6 @@ Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day6
 Suggested hook: 'You only type to AI? Aadhi power waste ho rahi hai.'
-  hai.
 Topic tags:
 - AI in 10 Days
 - Intermediate
