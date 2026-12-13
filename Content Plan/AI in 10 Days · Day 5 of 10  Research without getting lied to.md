@@ -4,7 +4,7 @@ Video: 'AI in 10 Days · Day 5 of 10: Research without getting lied to'
 Date: '2026-12-18'
 Day: Fri
 Slot key: slot:2026-12-18#1
-Status: Topic Locked
+Status: Card Ready
 Topic locked: true
 Locked at: '2026-12-11T18:01:33+00:00'
 Approval: Pending
@@ -25,4 +25,6 @@ Idea:
 - '[[Idea Bank/AI in 10 Days - Day 5 - Research without getting lied to]]'
 Weekly plan:
 - '[[Weekly Plans/Week 2026-W51 (Dec 14 – Dec 20)]]'
+Content card:
+- '[[Scripts/AI in 10 Days · Day 5 of 10  Research without getting lied to · card v1]]'
 ---

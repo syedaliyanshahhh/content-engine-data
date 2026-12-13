@@ -4,7 +4,7 @@ Video: 'AI in 10 Days · Day 3 of 10: Feed it your stuff'
 Date: '2026-12-16'
 Day: Wed
 Slot key: slot:2026-12-16#1
-Status: Topic Locked
+Status: Card Ready
 Topic locked: true
 Locked at: '2026-12-11T18:01:33+00:00'
 Approval: Pending
@@ -25,4 +25,6 @@ Idea:
 - '[[Idea Bank/AI in 10 Days - Day 3 - Feed it your stuff]]'
 Weekly plan:
 - '[[Weekly Plans/Week 2026-W51 (Dec 14 – Dec 20)]]'
+Content card:
+- '[[Scripts/AI in 10 Days · Day 3 of 10  Feed it your stuff · card v1]]'
 ---

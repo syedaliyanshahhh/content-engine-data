@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 2 of 10 (Beginner). Script already appr
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 2 of 10  The 4-part prompt]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 2 of 10  The 4-part prompt · card v1]]'
 ---
 ## Series
 

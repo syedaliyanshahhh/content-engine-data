@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 3 of 10 (Beginner). Script already appr
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 3 of 10  Feed it your stuff]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 3 of 10  Feed it your stuff · card v1]]'
 ---
 ## Series
 

@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 1 of 10 (Beginner). Script already appr
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 1 of 10  AI isn''t magic, it''s autocomplete]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 1 of 10  AI isn''t magic, it''s autocomplete · card v1]]'
 ---
 ## Series
 

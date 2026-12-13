@@ -4,7 +4,7 @@ Video: 'AI in 10 Days · Day 2 of 10: The 4-part prompt'
 Date: '2026-12-15'
 Day: Tue
 Slot key: slot:2026-12-15#1
-Status: Topic Locked
+Status: Card Ready
 Topic locked: true
 Locked at: '2026-12-11T18:01:33+00:00'
 Approval: Pending
@@ -25,4 +25,6 @@ Idea:
 - '[[Idea Bank/AI in 10 Days - Day 2 - The 4-part prompt]]'
 Weekly plan:
 - '[[Weekly Plans/Week 2026-W51 (Dec 14 – Dec 20)]]'
+Content card:
+- '[[Scripts/AI in 10 Days · Day 2 of 10  The 4-part prompt · card v1]]'
 ---

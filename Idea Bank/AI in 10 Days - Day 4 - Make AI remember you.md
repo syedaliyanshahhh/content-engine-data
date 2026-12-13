@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 4 of 10 (Intermediate). Script already 
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 4 of 10  Make AI remember you]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 4 of 10  Make AI remember you · card v1]]'
 ---
 ## Series
 

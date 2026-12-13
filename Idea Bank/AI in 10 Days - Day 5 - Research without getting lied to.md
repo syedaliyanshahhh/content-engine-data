@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 5 of 10 (Intermediate). Script already 
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 5 of 10  Research without getting lied to]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 5 of 10  Research without getting lied to · card v1]]'
 ---
 ## Series
 
