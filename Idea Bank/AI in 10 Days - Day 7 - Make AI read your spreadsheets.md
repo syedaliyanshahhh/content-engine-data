@@ -10,13 +10,11 @@ Format: Short
 Cluster: AI in 10 Days
 Brand fit pass: true
 Engine key: series:ai-in-10-days:day7
-Suggested hook: 'Excel dekh ke dimaag band ho jata hai? Not anymore.'
+Suggested hook: Excel dekh ke dimaag band ho jata hai? Ab zaroorat nahi.
 Topic tags:
 - AI in 10 Days
 - Intermediate
-Engine notes: 'Series AI in 10 Days, Day 7 of 10 (Intermediate). Script already approved
-  by the creator: variation A must be the approved script below, word for word (rule
-  4). Variation B: same structure and style, different hook family. CTA: Save.'
+Engine notes: 'Series AI in 10 Days, Day 7 of 10 (Intermediate). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Save.'
 Sources: []
 Plan item: []
 Scripts: []
@@ -27,13 +25,13 @@ AI in 10 Days · Day 7 of 10 · Intermediate. Next series after Day 10: How to M
 
 ## Approved script (use word for word as variation A)
 
-Excel dekh ke dimaag band ho jata hai? Not anymore.
+Excel dekh ke dimaag band ho jata hai? Ab zaroorat nahi.
 Welcome to AI in 10 Days. Day 7.
-Everyone has data. Jawab nikalna mushkil hota hai.
-Think of AI as an analyst jo tumhari file 10 second mein padh leta hai.
-Upload the file, aur seedha sawal poocho.
+Everyone has data. Getting answers out of it is the hard part.
+Think of AI as an analyst who reads your file in 10 seconds.
+Upload the file, and ask a direct question.
 Seedhi baat: 3 questions.
-"Which month did best?" "Make a chart." "What's unusual in this data?" PDF ho toh: "summary in 5 points, aur saari deadlines."
+"Which month did best?" "Make a chart." "What's unusual in this data?" For a PDF: "summary in 5 points, and list every deadline."
 Same file. Ab report ready hai.
 Formula yaad nahi karna. Just ask the question.
-Every business needs this kaam, roz. Save this, kal Day 8 se Pro level.
+Every business needs this work, every day. Save this, kal Day 8 se Pro level.
