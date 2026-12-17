@@ -1,6 +1,6 @@
 ---
 engine_id: 76a804538d0348e08d201f6a2b5c06f5
-Scan error: ''
+Scan error: '2026-12-17 15:00 SourceError: Instagram listing failed (Failed): The site wants a login. Open Firefox, log in to the site (Instagram/TikTok/YouTube) and retry. Or paste the transcript. ERROR: could not find firefox cookies database in ''/Users/aliyanbukhari/Library/Application Support/Firefox/Profiles'''
 Priority: null
 Platforms:
 - Instagram
@@ -17,7 +17,7 @@ Lock baseline: false
 State: Active
 Profile URL: https://www.instagram.com/saddamh1/
 Baseline engagement %: null
-Last scanned: null
+Last scanned: '2026-12-17T15:00:08.524577+00:00'
 Baseline velocity: null
 Name: saddamh1
 Ideas: []
