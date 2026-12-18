@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 6 of 10 (Intermediate). Script already 
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 6 of 10  AI that sees, speaks and draws]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 6 of 10  AI that sees, speaks and draws · card v1]]'
 ---
 ## Series
 

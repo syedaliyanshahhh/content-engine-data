@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 9 of 10 (Pro). Script already approved 
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 9 of 10  Agents  AI that does the work]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 9 of 10  Agents  AI that does the work · card v1]]'
 ---
 ## Series
 

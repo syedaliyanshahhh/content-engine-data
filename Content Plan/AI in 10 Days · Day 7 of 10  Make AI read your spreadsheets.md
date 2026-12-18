@@ -4,7 +4,7 @@ Video: 'AI in 10 Days · Day 7 of 10: Make AI read your spreadsheets'
 Date: '2026-12-22'
 Day: Tue
 Slot key: slot:2026-12-22#1
-Status: Topic Locked
+Status: Card Ready
 Topic locked: true
 Locked at: '2026-12-18T15:30:06+00:00'
 Approval: Pending
@@ -25,4 +25,6 @@ Idea:
 - '[[Idea Bank/AI in 10 Days - Day 7 - Make AI read your spreadsheets]]'
 Weekly plan:
 - '[[Weekly Plans/Week 2026-W52 (Dec 21 – Dec 27)]]'
+Content card:
+- '[[Scripts/AI in 10 Days · Day 7 of 10  Make AI read your spreadsheets · card v1]]'
 ---

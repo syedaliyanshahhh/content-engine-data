@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 8 of 10 (Pro). Script already approved 
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 8 of 10  Your first automation]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 8 of 10  Your first automation · card v1]]'
 ---
 ## Series
 

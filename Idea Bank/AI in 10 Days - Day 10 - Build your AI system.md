@@ -18,7 +18,8 @@ Engine notes: 'Series AI in 10 Days, Day 10 of 10 (Pro). Script already approved
 Sources: []
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 10 of 10  Build your AI system]]'
-Scripts: []
+Scripts:
+- '[[Scripts/AI in 10 Days · Day 10 of 10  Build your AI system · card v1]]'
 ---
 ## Series
 
