@@ -39,6 +39,7 @@ Hook alternates: 'A: Tum AI ko Google ki tarah use kar rahe ho. Isi liye results
 Prompt versions: script_variations.v1, captions.v1
 Voice guide version: '1.0'
 DNA version: '1.2'
+Chosen variation: A
 ---
 AI in 10 Days · Day 1 of 10: AI isn't magic, it's autocomplete · pick one: set Chosen variation = A or B. For changes, write Feedback, set Status = Needs revision, and the next generate-cards run makes a new version (lines you edited on this page are kept word for word).
 
