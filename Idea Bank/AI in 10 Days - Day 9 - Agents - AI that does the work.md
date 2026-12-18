@@ -1,7 +1,7 @@
 ---
 engine_id: 3d22dfe97c334902b21ec58fad0ac12c
 Idea: 'AI in 10 Days · Day 9 of 10: Agents: AI that does the work'
-Status: Approved
+Status: Topic Locked
 Priority: Must-Do
 Review rank: 2
 Content job: Reach
@@ -16,7 +16,8 @@ Topic tags:
 - Pro
 Engine notes: 'Series AI in 10 Days, Day 9 of 10 (Pro). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Share.'
 Sources: []
-Plan item: []
+Plan item:
+- '[[Content Plan/AI in 10 Days · Day 9 of 10  Agents  AI that does the work]]'
 Scripts: []
 ---
 ## Series

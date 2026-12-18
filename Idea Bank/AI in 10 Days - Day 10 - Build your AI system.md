@@ -1,7 +1,7 @@
 ---
 engine_id: 148572826fdf45ddafa30a22042d4c64
 Idea: 'AI in 10 Days · Day 10 of 10: Build your AI system'
-Status: Approved
+Status: Topic Locked
 Priority: Must-Do
 Review rank: 1
 Content job: Reach
@@ -16,7 +16,8 @@ Topic tags:
 - Pro
 Engine notes: 'Series AI in 10 Days, Day 10 of 10 (Pro). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Follow.'
 Sources: []
-Plan item: []
+Plan item:
+- '[[Content Plan/AI in 10 Days · Day 10 of 10  Build your AI system]]'
 Scripts: []
 ---
 ## Series

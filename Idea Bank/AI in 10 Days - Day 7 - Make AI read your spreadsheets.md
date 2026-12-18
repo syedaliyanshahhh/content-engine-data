@@ -1,7 +1,7 @@
 ---
 engine_id: 87e5b85c3f87402abb1705a766b8a66f
 Idea: 'AI in 10 Days · Day 7 of 10: Make AI read your spreadsheets'
-Status: Approved
+Status: Topic Locked
 Priority: Must-Do
 Review rank: 4
 Content job: Trust
@@ -16,7 +16,8 @@ Topic tags:
 - Intermediate
 Engine notes: 'Series AI in 10 Days, Day 7 of 10 (Intermediate). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Save.'
 Sources: []
-Plan item: []
+Plan item:
+- '[[Content Plan/AI in 10 Days · Day 7 of 10  Make AI read your spreadsheets]]'
 Scripts: []
 ---
 ## Series

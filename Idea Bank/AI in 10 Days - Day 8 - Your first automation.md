@@ -1,7 +1,7 @@
 ---
 engine_id: 7fb15f2c72a84269b65f9f8afb5a001b
 Idea: 'AI in 10 Days · Day 8 of 10: Your first automation'
-Status: Approved
+Status: Topic Locked
 Priority: Must-Do
 Review rank: 3
 Content job: Trust
@@ -16,7 +16,8 @@ Topic tags:
 - Pro
 Engine notes: 'Series AI in 10 Days, Day 8 of 10 (Pro). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Save.'
 Sources: []
-Plan item: []
+Plan item:
+- '[[Content Plan/AI in 10 Days · Day 8 of 10  Your first automation]]'
 Scripts: []
 ---
 ## Series

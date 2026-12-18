@@ -1,7 +1,7 @@
 ---
 engine_id: 04e063b7c1fc488da66fc3d707e51ac9
 Idea: 'AI in 10 Days · Day 6 of 10: AI that sees, speaks and draws'
-Status: Approved
+Status: Topic Locked
 Priority: Must-Do
 Review rank: 5
 Content job: Reach
@@ -16,7 +16,8 @@ Topic tags:
 - Intermediate
 Engine notes: 'Series AI in 10 Days, Day 6 of 10 (Intermediate). Script already approved by the creator: variation A must be the approved script below, word for word (rule 4). Variation B: same structure and style, different hook family. CTA: Share.'
 Sources: []
-Plan item: []
+Plan item:
+- '[[Content Plan/AI in 10 Days · Day 6 of 10  AI that sees, speaks and draws]]'
 Scripts: []
 ---
 ## Series
