@@ -1,7 +1,7 @@
 ---
 engine_id: 8b7bb2dc806b4baba901372d30dab09a
 Idea: 'AI in 10 Days · Day 1 of 10: AI isn''t magic, it''s autocomplete'
-Status: Topic Locked
+Status: Scripted
 Priority: Must-Do
 Review rank: 10
 Content job: Trust

@@ -7,7 +7,7 @@ Idea:
 Plan item:
 - '[[Content Plan/AI in 10 Days · Day 1 of 10  AI isn''t magic, it''s autocomplete]]'
 Version: 1
-Status: Card Ready
+Status: Script Chosen
 Format: Short
 Platform:
 - Instagram
